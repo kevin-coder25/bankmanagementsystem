@@ -39,12 +39,12 @@ A console-based banking system built in C#. It simulates core banking operations
 ## Getting Started
 
 ### Prerequisites
-- [.NET SDK](https://dotnet.microsoft.com/download) (6.0 or later recommended)
+- [.NET SDK 10.0](https://dotnet.microsoft.com/download) (the project targets `net10.0`)
 
 ### Running the project
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/kevin-coder25/bankmanagementsystem.git
+cd bankmanagementsystem
 dotnet run
 ```
 
